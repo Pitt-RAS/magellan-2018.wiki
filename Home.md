@@ -6,13 +6,14 @@ When a software item says finished, it means it should be merged by this date!
 * 20 Jan: 
     * Submit SGB BoM by 23rd
     * SGB meets on the 24th, get funds soon after hopefully. Over $1.2k triggers extra review that happens early next week
-    * Obstacle detection V0.1 finished
+    * ~~Obstacle detection V0.1 finished~~
 * 27 Jan: 
     * Purchase parts from BoM
     * Sim finished
     * Python version of planner with basic functionality is done (V0.1)
     * GPS navigation finished
     * Vision node code finished (not tuned)
+    * Obstacle detection V0.1 finished
 * 3 Feb: 
 * 10 Feb: 
     * Begin arena assembly (start earlier if possible)
